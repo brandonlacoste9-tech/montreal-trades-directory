@@ -9,3 +9,5 @@
 - [x] Research and add more Quebec trade companies beyond Montreal and the West Island.
 - [x] Add location data needed for a Quebec location finder experience.
 - [x] Build a location finder that helps users discover companies by place.
+- [x] Fix the homepage error caused by the Google Maps JavaScript API loading multiple times.
+- [ ] Validate the homepage map after the Google Maps duplicate-load fix and save a checkpoint.

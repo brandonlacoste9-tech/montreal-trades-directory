@@ -21,3 +21,9 @@ The French view also renders the new West Island additions correctly. Coverage l
 The live homepage renders the new **Quebec Trades** branding with the updated Quebec-wide hero messaging, the bilingual language toggle, and the expanded public directory cards that now show city, phone, and hours.
 
 The browser-rendered content confirms that the expanded Quebec coverage is visible on the public site, including the added Quebec City and Laval company entries and the new location-finder section. A deeper interactive browser session was interrupted by a browser extension error, so final validation also relied on the passing type check, test suite, production build, database migration, and project status health check.
+
+## Google Maps Loader Fix Validation
+
+The homepage and the location-finder entry point both loaded after the shared map-loader change. The recent browser console log no longer showed a fresh repeat of the specific duplicate-load error during the latest validation pass, although the historical log still contains the earlier error entry reported by the user.
+
+The current remaining console output is the Google Maps performance warning about loading without the recommended async loading parameter, which is separate from the duplicate-include error the fix targeted.
