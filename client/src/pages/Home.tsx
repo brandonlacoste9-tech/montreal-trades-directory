@@ -20,6 +20,7 @@ const copy = {
       directory: "Directory",
       finder: "Location finder",
       request: "Request listing",
+      contractors: "For contractors",
     },
     hero: {
       eyebrow: "Bilingual trades discovery across Quebec",
@@ -83,6 +84,7 @@ const copy = {
       directory: "Répertoire",
       finder: "Repérage géographique",
       request: "Demande d'ajout",
+      contractors: "Pour les entrepreneurs",
     },
     hero: {
       eyebrow: "Découverte bilingue des métiers partout au Québec",
@@ -203,6 +205,7 @@ export default function Home() {
           <nav className="hidden items-center gap-5 text-sm text-[#112331]/70 lg:flex">
             <a href="#directory" className="hover:text-[#112331]">{t.nav.directory}</a>
             <a href="#finder" className="hover:text-[#112331]">{t.nav.finder}</a>
+            <Link href="/for-contractors" className="hover:text-[#112331]">{t.nav.contractors}</Link>
             <Link href="/request-listing" className="hover:text-[#112331]">{t.nav.request}</Link>
           </nav>
 

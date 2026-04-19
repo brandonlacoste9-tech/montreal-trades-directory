@@ -1,6 +1,7 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import BusinessProfile from "@/pages/BusinessProfile";
+import ForContractors from "@/pages/ForContractors";
 import Home from "@/pages/Home";
 import NotFound from "@/pages/NotFound";
 import RequestListing from "@/pages/RequestListing";
@@ -14,6 +15,7 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/business/:slug" component={BusinessProfile} />
       <Route path="/request-listing" component={RequestListing} />
+      <Route path="/for-contractors" component={ForContractors} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>

@@ -18,3 +18,18 @@
 - [x] Update the Google Maps script loading approach to remove the remaining loading warning if supported by the integration.
 - [x] Add a clear map fallback message and resilient UI state when the external map service is unavailable.
 - [x] Validate the upgraded map experience with tests, browser checks, and a new checkpoint.
+- [x] Define the reusable skill scope from the Quebec Trades build, expansion, debugging, and refinement workflow.
+- [x] Initialize a new skill package for the reusable Quebec Trades website workflow.
+- [x] Write the skill instructions and any bundled reusable resources.
+- [x] Validate the new skill package and deliver it to the user.
+- [x] Keep monetization features simple and avoid adding a database.
+- [x] Define paid contractor service offers that work with a static or low-complexity site.
+- [x] Define Quebec Trades paid contractor packages and upgrade positioning.
+- [x] Add contractor-facing pricing and upgrade sales pages to the site.
+- [x] Add payment capability for paid upgrades.
+- [x] Connect payment configuration and validate the monetization flow.
+- [x] Create the bilingual For Contractors pricing page with Stripe checkout initiation.
+- [x] Register the /for-contractors route and add the contractor navigation link.
+- [x] Add the Stripe webhook endpoint and verification flow for checkout completions.
+- [x] Run TypeScript and production build validation for the monetization changes.
+- [ ] Save a new checkpoint for the completed monetization layer.
