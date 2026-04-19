@@ -2,7 +2,7 @@
 
 ## Current status
 
-Quebec Trades appears ready for publish from an application-health perspective. The current managed status shows the development server running normally, with no reported language-service or TypeScript errors, dependencies in good condition, and the latest saved checkpoint available as **`0cce3157`**. The recent server output also shows successful Stripe webhook activity during sandbox testing, which supports the payment flow readiness you validated.
+Quebec Trades appears ready for publish from an application-health perspective. The current managed status shows the development server running normally, with no reported language-service or TypeScript errors, dependencies in good condition, and the latest saved checkpoint available as **`ecf5a238`**. The recent server output also shows successful Stripe webhook activity during sandbox testing, which supports the payment flow readiness you validated.
 
 | Area | Current state | Notes |
 |---|---|---|
@@ -11,7 +11,7 @@ Quebec Trades appears ready for publish from an application-health perspective. 
 | Language service | No errors | No active code diagnostics reported |
 | Dependencies | OK | No package health issues reported |
 | Stripe sandbox flow | Verified | Success redirect and webhook activity were observed |
-| Checkpoint | Ready | Latest saved checkpoint: `0cce3157` |
+| Checkpoint | Ready | Latest saved checkpoint: `ecf5a238` |
 
 ## What is still important before publish
 
@@ -30,7 +30,7 @@ Because publishing must be done from the Management UI, the next step is straigh
 
 | Step | Action |
 |---|---|
-| 1 | Open the latest checkpoint for version `0cce3157` |
+| 1 | Open the latest checkpoint for version `ecf5a238` |
 | 2 | Click **Publish** in the Management UI |
 | 3 | Open the live domain after publish completes |
 | 4 | Verify the homepage, directory navigation, and `/for-contractors` page |

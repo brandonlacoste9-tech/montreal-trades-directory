@@ -39,5 +39,7 @@
 - [x] Draft reusable contractor follow-up email templates for purchase confirmation, clarification, and fulfillment completion.
 - [x] Assist the user with claiming the Stripe sandbox and beginning live sandbox checkout testing.
 - [x] Review Quebec Trades publish readiness and provide the exact publish steps.
-- [ ] Save a new checkpoint after the publish-readiness documentation updates so the delivered version matches the current state.
+- [x] Save a new checkpoint after the publish-readiness documentation updates so the delivered version matches the current state.
 - [x] Re-run production build validation for the current publish-ready state.
+- [x] Prepare the Quebec Trades contractor email export and confirm that the current project-owned data contains no stored contractor emails yet.
+- [x] Draft a contractor outreach email campaign for Quebec Trades.
