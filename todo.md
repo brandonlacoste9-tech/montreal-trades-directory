@@ -1,5 +1,11 @@
-- [ ] Use the provided Firecrawl access to research additional West Island Montreal trades businesses.
-- [ ] Verify each candidate business with a public website and relevant service category.
-- [ ] Prepare bilingual English and French descriptions and coverage labels for the new entries.
-- [ ] Add the new West Island businesses to the site directory and refresh any related copy.
-- [ ] Validate the updated site and save a new checkpoint for delivery.
+- [x] Review the current routing, directory data, and UI structure for search, profiles, and listing requests.
+- [x] Add the project capability needed for a working request-to-be-listed submission flow.
+- [x] Implement a search bar with neighbourhood and service filters.
+- [x] Create dedicated profile pages for each business with phone and hours.
+- [x] Build a West Island company submission form with validation and submission handling.
+- [x] Validate the new user flows and save a checkpoint.
+- [x] Integrate quebectrades@gmail.com into the listing request experience and contact details.
+- [x] Rename the website brand from Montreal Trades Directory to Quebec Trades.
+- [x] Research and add more Quebec trade companies beyond Montreal and the West Island.
+- [x] Add location data needed for a Quebec location finder experience.
+- [x] Build a location finder that helps users discover companies by place.
