@@ -32,4 +32,12 @@
 - [x] Register the /for-contractors route and add the contractor navigation link.
 - [x] Add the Stripe webhook endpoint and verification flow for checkout completions.
 - [x] Run TypeScript and production build validation for the monetization changes.
-- [ ] Save a new checkpoint for the completed monetization layer.
+- [x] Save a new checkpoint for the completed monetization layer.
+- [x] Prepare a Stripe sandbox test checklist for the Quebec Trades contractor checkout flow.
+- [x] Define a simple post-purchase fulfillment workflow for contractor upgrade purchases.
+- [x] Create a lightweight contractor purchase tracker template for Quebec Trades operations.
+- [x] Draft reusable contractor follow-up email templates for purchase confirmation, clarification, and fulfillment completion.
+- [x] Assist the user with claiming the Stripe sandbox and beginning live sandbox checkout testing.
+- [x] Review Quebec Trades publish readiness and provide the exact publish steps.
+- [ ] Save a new checkpoint after the publish-readiness documentation updates so the delivered version matches the current state.
+- [x] Re-run production build validation for the current publish-ready state.
