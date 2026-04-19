@@ -1,0 +1,5 @@
+- [ ] Use the provided Firecrawl access to research additional West Island Montreal trades businesses.
+- [ ] Verify each candidate business with a public website and relevant service category.
+- [ ] Prepare bilingual English and French descriptions and coverage labels for the new entries.
+- [ ] Add the new West Island businesses to the site directory and refresh any related copy.
+- [ ] Validate the updated site and save a new checkpoint for delivery.

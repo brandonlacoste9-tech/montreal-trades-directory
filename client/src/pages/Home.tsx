@@ -126,6 +126,60 @@ const businesses: Business[] = [
     image: images.plumbing,
   },
   {
+    name: "Dr. Plummer",
+    category: "plumbing",
+    coverage: {
+      en: "West Island: Pointe-Claire, Kirkland, Beaconsfield, DDO",
+      fr: "Ouest-de-l'Île : Pointe-Claire, Kirkland, Beaconsfield, DDO",
+    },
+    website: "https://www.drplummer.ca/",
+    description: {
+      en: "Residential plumbing company serving West Island households with repairs, drain work, emergency response, and long-standing local experience.",
+      fr: "Entreprise de plomberie résidentielle au service des ménages de l'Ouest-de-l'Île avec réparations, travaux de drainage, interventions d'urgence et solide expérience locale.",
+    },
+    services: {
+      en: ["Residential", "Drain work", "24/7 emergencies"],
+      fr: ["Résidentiel", "Drainage", "Urgences 24/7"],
+    },
+    image: images.plumbing,
+  },
+  {
+    name: "Genie Plomberie",
+    category: "plumbing",
+    coverage: {
+      en: "West Island: Dorval, Pointe-Claire, DDO",
+      fr: "Ouest-de-l'Île : Dorval, Pointe-Claire, DDO",
+    },
+    website: "https://www.genieplomberie.com/",
+    description: {
+      en: "Family-run plumbing business offering residential and commercial plumbing expertise across key West Island municipalities.",
+      fr: "Entreprise familiale de plomberie offrant une expertise résidentielle et commerciale dans plusieurs municipalités clés de l'Ouest-de-l'Île.",
+    },
+    services: {
+      en: ["Family business", "Commercial", "Residential"],
+      fr: ["Entreprise familiale", "Commercial", "Résidentiel"],
+    },
+    image: images.plumbing,
+  },
+  {
+    name: "Precision Plumbing",
+    category: "plumbing",
+    coverage: {
+      en: "Pointe-Claire and surrounding West Island areas",
+      fr: "Pointe-Claire et secteurs voisins de l'Ouest-de-l'Île",
+    },
+    website: "https://www.plomberieprecision.ca/",
+    description: {
+      en: "Pointe-Claire-focused plumbing service positioned around dependable solutions for repairs, service calls, and local plumbing needs.",
+      fr: "Service de plomberie axé sur Pointe-Claire, misant sur des solutions fiables pour les réparations, les appels de service et les besoins locaux en plomberie.",
+    },
+    services: {
+      en: ["Service calls", "Repairs", "Local coverage"],
+      fr: ["Appels de service", "Réparations", "Couverture locale"],
+    },
+    image: images.plumbing,
+  },
+  {
     name: "Voltcom",
     category: "electrical",
     coverage: {
@@ -198,6 +252,60 @@ const businesses: Business[] = [
     image: images.electrical,
   },
   {
+    name: "A.J. Théorêt",
+    category: "electrical",
+    coverage: {
+      en: "Montréal and West Island",
+      fr: "Montréal et Ouest-de-l'Île",
+    },
+    website: "https://ajtheoret.com/en/",
+    description: {
+      en: "Established electrical contractor promoting broad installation, repair, and upgrade services for businesses and properties in Montreal and the West Island.",
+      fr: "Entrepreneur électricien bien établi, mettant de l'avant des services d'installation, de réparation et de mise à niveau pour les entreprises et les propriétés à Montréal et dans l'Ouest-de-l'Île.",
+    },
+    services: {
+      en: ["Installations", "Repairs", "Upgrades"],
+      fr: ["Installations", "Réparations", "Mises à niveau"],
+    },
+    image: images.electrical,
+  },
+  {
+    name: "Electrilex",
+    category: "electrical",
+    coverage: {
+      en: "Pointe-Claire and West Island",
+      fr: "Pointe-Claire et Ouest-de-l'Île",
+    },
+    website: "https://electrilex.com/",
+    description: {
+      en: "Pointe-Claire-based residential electrical company serving Montreal and the West Island with homeowner-focused electrical work.",
+      fr: "Entreprise d'électricité résidentielle basée à Pointe-Claire, desservant Montréal et l'Ouest-de-l'Île avec des travaux axés sur les besoins des propriétaires.",
+    },
+    services: {
+      en: ["Residential", "Homeowners", "West Island"],
+      fr: ["Résidentiel", "Propriétaires", "Ouest-de-l'Île"],
+    },
+    image: images.electrical,
+  },
+  {
+    name: "Prince Electric",
+    category: "electrical",
+    coverage: {
+      en: "West Island service area",
+      fr: "Territoire de service de l'Ouest-de-l'Île",
+    },
+    website: "https://www.princeelectrique.com/book-electrician",
+    description: {
+      en: "West Island electrician service offering quotes, installations, upgrades, and practical electrical support for local clients.",
+      fr: "Service d'électricien de l'Ouest-de-l'Île offrant des soumissions, des installations, des mises à niveau et un soutien électrique pratique pour la clientèle locale.",
+    },
+    services: {
+      en: ["Quotes", "Installations", "Electrical service"],
+      fr: ["Soumissions", "Installations", "Service électrique"],
+    },
+    image: images.electrical,
+  },
+  {
     name: "Newsam Construction",
     category: "construction",
     coverage: {
@@ -266,6 +374,60 @@ const businesses: Business[] = [
     services: {
       en: ["Modern homes", "Renovation", "Construction"],
       fr: ["Maisons modernes", "Rénovation", "Construction"],
+    },
+    image: images.construction,
+  },
+  {
+    name: "Westside Renovation",
+    category: "construction",
+    coverage: {
+      en: "West Island",
+      fr: "Ouest-de-l'Île",
+    },
+    website: "https://westsiderenovation.com/",
+    description: {
+      en: "Licensed general contractor promoting home additions and renovation services specifically for West Island homeowners.",
+      fr: "Entrepreneur général licencié mettant de l'avant des services d'agrandissement et de rénovation résidentielle pour les propriétaires de l'Ouest-de-l'Île.",
+    },
+    services: {
+      en: ["General contractor", "Additions", "Renovations"],
+      fr: ["Entreprise générale", "Agrandissements", "Rénovations"],
+    },
+    image: images.construction,
+  },
+  {
+    name: "Apex Reno Inc.",
+    category: "construction",
+    coverage: {
+      en: "Montréal and West Island",
+      fr: "Montréal et Ouest-de-l'Île",
+    },
+    website: "https://apexreno.ca/",
+    description: {
+      en: "General contractor serving Montreal and the West Island with renovation expertise across kitchens, bathrooms, and broader residential improvements.",
+      fr: "Entrepreneur général desservant Montréal et l'Ouest-de-l'Île, avec une expertise en rénovation de cuisines, salles de bains et autres améliorations résidentielles.",
+    },
+    services: {
+      en: ["General contractor", "Kitchens", "Bathrooms"],
+      fr: ["Entreprise générale", "Cuisines", "Salles de bains"],
+    },
+    image: images.construction,
+  },
+  {
+    name: "Bass Renovations",
+    category: "construction",
+    coverage: {
+      en: "West Island residential market",
+      fr: "Marché résidentiel de l'Ouest-de-l'Île",
+    },
+    website: "https://bassrenovations.ca/about-renovation-contractor-west-island/",
+    description: {
+      en: "Licensed and insured renovation contractor focused on West Island homes, with experience in bathrooms, kitchens, and basement projects.",
+      fr: "Entrepreneur en rénovation licencié et assuré, axé sur les maisons de l'Ouest-de-l'Île, avec de l'expérience en salles de bains, cuisines et projets de sous-sol.",
+    },
+    services: {
+      en: ["Licensed contractor", "Bathrooms", "Basements"],
+      fr: ["Entrepreneur licencié", "Salles de bains", "Sous-sols"],
     },
     image: images.construction,
   },
