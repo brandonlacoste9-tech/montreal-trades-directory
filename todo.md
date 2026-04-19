@@ -14,3 +14,7 @@
 - [x] Reproduce the homepage map load after the loader change and confirm the browser console no longer logs the duplicate Google Maps API multiple-times error.
 - [x] Add automated coverage for the shared Google Maps loader to ensure multiple mounts do not inject the script more than once.
 - [x] Re-mark the homepage map validation task complete only after confirming the fix in a fresh validation pass.
+- [x] Replace deprecated Google Maps markers with AdvancedMarkerElement in the location finder.
+- [x] Update the Google Maps script loading approach to remove the remaining loading warning if supported by the integration.
+- [x] Add a clear map fallback message and resilient UI state when the external map service is unavailable.
+- [x] Validate the upgraded map experience with tests, browser checks, and a new checkpoint.

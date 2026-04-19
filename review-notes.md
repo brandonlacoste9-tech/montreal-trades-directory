@@ -27,3 +27,9 @@ The browser-rendered content confirms that the expanded Quebec coverage is visib
 The homepage and the location-finder entry point both loaded after the shared map-loader change. The recent browser console log no longer showed a fresh repeat of the specific duplicate-load error during the latest validation pass, although the historical log still contains the earlier error entry reported by the user.
 
 The current remaining console output is the Google Maps performance warning about loading without the recommended async loading parameter, which is separate from the duplicate-include error the fix targeted.
+
+## Final Map Recommendation Validation
+
+A fresh homepage reload after the final recommendation updates showed no new duplicate Google Maps load error, no new async-loading warning, and no new advanced-marker click warning in the newest browser console entries. The most recent console activity after the final reload only showed normal development messages.
+
+The location finder now uses advanced markers, the shared loader resolves through a callback-based single script load, and the shared map component includes a visible fallback message so the page remains usable if the map service is unavailable.

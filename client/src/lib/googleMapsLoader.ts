@@ -17,18 +17,22 @@ type GoogleLike = {
 
 type LoaderDependencies = {
   getGoogle: () => GoogleLike | undefined;
+  getGlobalObject?: () => Record<string, unknown>;
   queryExistingScript: (selector: string) => ScriptLike | null;
   createScript: () => ScriptLike;
   appendScript: (script: ScriptLike) => void;
   scriptSrc: string;
+  callbackName?: string;
 };
 
 export function createGoogleMapsLoader({
   getGoogle,
+  getGlobalObject = () => globalThis as unknown as Record<string, unknown>,
   queryExistingScript,
   createScript,
   appendScript,
   scriptSrc,
+  callbackName,
 }: LoaderDependencies) {
   let pendingPromise: Promise<void> | null = null;
 
@@ -43,15 +47,39 @@ export function createGoogleMapsLoader({
 
     pendingPromise = new Promise((resolve, reject) => {
       const existingScript = queryExistingScript(MAP_SCRIPT_SELECTOR);
+      const globalObject = getGlobalObject();
 
-      const handleLoad = () => resolve();
+      const cleanupCallback = () => {
+        if (callbackName) {
+          delete globalObject[callbackName];
+        }
+      };
+
+      const handleLoad = () => {
+        cleanupCallback();
+        resolve();
+      };
+
       const handleError = () => {
+        cleanupCallback();
         pendingPromise = null;
         reject(new Error("Failed to load Google Maps script"));
       };
 
+      if (callbackName) {
+        globalObject[callbackName] = handleLoad;
+      }
+
       if (existingScript) {
-        existingScript.addEventListener("load", handleLoad, { once: true });
+        if (getGoogle()?.maps) {
+          cleanupCallback();
+          resolve();
+          return;
+        }
+
+        if (!callbackName) {
+          existingScript.addEventListener("load", handleLoad, { once: true });
+        }
         existingScript.addEventListener("error", handleError, { once: true });
         return;
       }
@@ -62,7 +90,9 @@ export function createGoogleMapsLoader({
       script.defer = true;
       script.crossOrigin = "anonymous";
       script.dataset.googleMapsLoader = "quebec-trades";
-      script.addEventListener("load", handleLoad, { once: true });
+      if (!callbackName) {
+        script.addEventListener("load", handleLoad, { once: true });
+      }
       script.addEventListener("error", handleError, { once: true });
       appendScript(script);
     });
