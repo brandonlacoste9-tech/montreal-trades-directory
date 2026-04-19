@@ -10,4 +10,7 @@
 - [x] Add location data needed for a Quebec location finder experience.
 - [x] Build a location finder that helps users discover companies by place.
 - [x] Fix the homepage error caused by the Google Maps JavaScript API loading multiple times.
-- [ ] Validate the homepage map after the Google Maps duplicate-load fix and save a checkpoint.
+- [x] Validate the homepage map after the Google Maps duplicate-load fix and save a checkpoint.
+- [x] Reproduce the homepage map load after the loader change and confirm the browser console no longer logs the duplicate Google Maps API multiple-times error.
+- [x] Add automated coverage for the shared Google Maps loader to ensure multiple mounts do not inject the script more than once.
+- [x] Re-mark the homepage map validation task complete only after confirming the fix in a fresh validation pass.

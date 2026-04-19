@@ -21,6 +21,7 @@
 
 import { useEffect, useRef } from "react";
 import { cn } from "@/lib/utils";
+import { createGoogleMapsLoader } from "@/lib/googleMapsLoader";
 
 declare global {
   interface Window {
@@ -33,51 +34,16 @@ const FORGE_BASE_URL =
   import.meta.env.VITE_FRONTEND_FORGE_API_URL ||
   "https://forge.butterfly-effect.dev";
 const MAPS_PROXY_URL = `${FORGE_BASE_URL}/v1/maps/proxy`;
-const MAP_SCRIPT_SELECTOR = 'script[data-google-maps-loader="quebec-trades"]';
 
-let mapsScriptPromise: Promise<void> | null = null;
-
-function loadMapScript(): Promise<void> {
-  if (typeof window === "undefined") {
-    return Promise.resolve();
-  }
-
-  if (window.google?.maps) {
-    return Promise.resolve();
-  }
-
-  if (mapsScriptPromise) {
-    return mapsScriptPromise;
-  }
-
-  mapsScriptPromise = new Promise((resolve, reject) => {
-    const existingScript = document.querySelector(MAP_SCRIPT_SELECTOR) as HTMLScriptElement | null;
-
-    const handleLoad = () => resolve();
-    const handleError = () => {
-      mapsScriptPromise = null;
-      reject(new Error("Failed to load Google Maps script"));
-    };
-
-    if (existingScript) {
-      existingScript.addEventListener("load", handleLoad, { once: true });
-      existingScript.addEventListener("error", handleError, { once: true });
-      return;
-    }
-
-    const script = document.createElement("script");
-    script.src = `${MAPS_PROXY_URL}/maps/api/js?key=${API_KEY}&v=weekly&libraries=marker,places,geocoding,geometry`;
-    script.async = true;
-    script.defer = true;
-    script.crossOrigin = "anonymous";
-    script.dataset.googleMapsLoader = "quebec-trades";
-    script.addEventListener("load", handleLoad, { once: true });
-    script.addEventListener("error", handleError, { once: true });
-    document.head.appendChild(script);
-  });
-
-  return mapsScriptPromise;
-}
+const loadMapScript = createGoogleMapsLoader({
+  getGoogle: () => window.google,
+  queryExistingScript: (selector) => document.querySelector(selector) as HTMLScriptElement | null,
+  createScript: () => document.createElement("script"),
+  appendScript: (script) => {
+    document.head.appendChild(script as HTMLScriptElement);
+  },
+  scriptSrc: `${MAPS_PROXY_URL}/maps/api/js?key=${API_KEY}&v=weekly&libraries=marker,places,geocoding,geometry`,
+});
 
 interface MapViewProps {
   className?: string;
